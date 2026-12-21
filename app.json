@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "STUDEALS",
+    "slug": "studenthub",
+    "version": "1.0.0",
+    "scheme": "studenthub",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.studenthub.app"
+    },
+    "android": {
+      "package": "com.studenthub.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#2A303A",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "STUDEALS needs access to your photos so you can upload your student verification document and profile picture."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0E8FF2"
+        }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#2A303A"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
